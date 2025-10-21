@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildBoost AI Agency</title>
+<style>
+/* --- Reset & base styles --- */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { line-height:1.6; color:#333; background:#f9f9f9; }
+a { text-decoration:none; color:inherit; }
+img { max-width:100%; }
+
+/* --- Header / Navigation --- */
+header { background:#1f1f1f; color:#fff; padding:20px 0; }
+nav { display:flex; justify-content: space-between; align-items:center; width:90%; margin:auto; }
+nav h1 { font-size:1.8rem; color:#00bfa5; }
+nav ul { display:flex; list-style:none; gap:20px; }
+nav ul li a { color:#fff; font-weight:bold; }
+
+/* --- Hero Section --- */
+.hero { background:#00bfa5; color:#fff; text-align:center; padding:100px 20px 60px; }
+.hero h2 { font-size:2.5rem; margin-bottom:20px; }
+.hero p { font-size:1.2rem; margin-bottom:30px; }
+.hero button { background:#fff; color:#00bfa5; border:none; padding:15px 30px; font-size:1rem; cursor:pointer; border-radius:5px; transition:0.3s; }
+.hero button:hover { background:#e0e0e0; }
+
+/* --- Sections --- */
+section { padding:80px 20px; width:90%; margin:auto; }
+h3 { font-size:2rem; margin-bottom:20px; text-align:center; color:#1f1f1f; }
+p { text-align:center; margin-bottom:40px; max-width:700px; margin-left:auto; margin-right:auto; }
+
+/* --- Features --- */
+.features { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+.feature { background:#fff; padding:20px; border-radius:10px; flex:1 1 250px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; }
+.feature h4 { margin-bottom:10px; color:#00bfa5; }
+
+/* --- Pricing --- */
+.pricing-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+.card { background:#fff; padding:30px; border-radius:10px; flex:1 1 250px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; }
+.card h4 { margin-bottom:15px; color:#00bfa5; }
+.card p { margin-bottom:20px; font-size:1rem; }
+.card button { background:#00bfa5; color:#fff; border:none; padding:10px 20px; cursor:pointer; border-radius:5px; transition:0.3s; }
+.card button:hover { background:#019e8a; }
+
+/* --- Contact Form --- */
+form { max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+input, textarea { padding:15px; border-radius:5px; border:1px solid #ccc; font-size:1rem; width:100%; }
+button.submit { background:#00bfa5; color:#fff; border:none; padding:15px; cursor:pointer; border-radius:5px; font-size:1rem; transition:0.3s; }
+button.submit:hover { background:#019e8a; }
+
+/* --- Footer --- */
+footer { background:#1f1f1f; color:#fff; text-align:center; padding:30px 20px; margin-top:40px; }
+
+/* --- Responsive --- */
+@media(max-width:768px){ .features, .pricing-cards { flex-direction:column; } }
+</style>
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header>
+<nav>
+<h1>BuildBoost AI</h1>
+<ul>
+<li><a href="#features">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<h2>Automate Your Business with AI</h2>
+<p>BuildBoost AI supercharges your agency with cutting-edge AI solutions that save time, increase revenue, and streamline workflows.</p>
+<button onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });">Get Started</button>
+</section>
+
+<!-- Features Section -->
+<section id="features">
+<h3>Our AI Services</h3>
+<p>From content creation to marketing automation, we have AI tools to boost every aspect of your business.</p>
+<div class="features">
+<div class="feature">
+<h4>Content Automation</h4>
+<p>Generate high-quality blog posts, social media content, and ad copy in seconds.</p>
+</div>
+<div class="feature">
+<h4>Marketing AI</h4>
+<p>Optimize campaigns, automate email flows, and track analytics effortlessly.</p>
+</div>
+<div class="feature">
+<h4>Design AI</h4>
+<p>Create stunning graphics, logos, and website visuals with AI-powered design tools.</p>
+</div>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+<h3>About BuildBoost AI</h3>
+<p>We are a startup dedicated to helping businesses leverage AI automation. Our mission is to empower entrepreneurs and agencies to achieve more with less manual work.</p>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing">
+<h3>Pricing Plans</h3>
+<div class="pricing-cards">
+<div class="card">
+<h4>Starter</h4>
+<p>Essential AI tools to kickstart your business automation.</p>
+<p><strong>$49/month</strong></p>
+<button>Choose Plan</button>
+</div>
+<div class="card">
+<h4>Pro</h4>
+<p>Advanced automation with marketing, content, and design AI tools.</p>
+<p><strong>$149/month</strong></p>
+<button>Choose Plan</button>
+</div>
+<div class="card">
+<h4>Enterprise</h4>
+<p>Complete AI automation suite with priority support and custom integrations.</p>
+<p><strong>$299/month</strong></p>
+<button>Choose Plan</button>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<h3>Contact Us</h3>
+<p>Send us a message or schedule a consultation. We'll get back to you as soon as possible.</p>
+<form onsubmit="alert('Thank you! This is a demo form. Connect to Formspree or another service for real submissions.'); return false;">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit" class="submit">Send Message</button>
+</form>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 BuildBoost AI Agency. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
